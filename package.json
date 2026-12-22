@@ -13,7 +13,6 @@
     "lint": "oxlint src server"
   },
   "dependencies": {
-    "@rollup/rollup-win32-x64-msvc": "^5.2.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
